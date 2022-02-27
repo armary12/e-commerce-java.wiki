@@ -24,7 +24,7 @@
 ### 6. User กดดำเนินการต่อ ระบบจะนำสู่หน้า payment ระบบจะให้ User กรอกข้อมูลบัตรเครดิต และ เลือกจำนวนของสินค้า 
 > API ที่เกี่ยวข้อง
 > * `POST	/api/v1/order/confirm`	
-> กรณี Payment Gateway ทำการชำระเงินไม่สำเหร็จ ระบบจะแสดง Error "Payment fail"
+> <br>กรณี Payment Gateway ทำการชำระเงินไม่สำเหร็จ ระบบจะแสดง Error "Payment fail"
 ### 7. ระบบแสดงข้อมูลสรุปการสั่งซื้อ
 > API ที่เกี่ยวข้อง
 > * `POST	/api/v1/order/confirm`	
